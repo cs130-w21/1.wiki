@@ -1,17 +1,19 @@
-# Stuff the client needs to send to daemon
-* Job identifier (unique #)
-* Name of docker image
-* Name of the target to build
-* Makefile
-* Tarball of project files (or as an optimization, input files needed for just that target)
-* Human readable metadata
+# Requirements
+
+## Client to Daemon (request)
+* Job identifier (unique)
+* Name of Docker image
+* Name of the Makefile target to build
+* Contents of `Makefile`
+* Input files needed for the target
+* Human-readable metadata
   * Name of the job
 
-# Stuff the daemon needs to send back
-* Job identifier (unique #)
-* Job status
-  * succeeded, return status
-  * failed, failure codes
-  * still in progress (heartbeat)
-* Tarball of output files from the target execution
-* Stdout and stderr
+## Daemon to Client (replies)
+* Job identifier (echoed)
+* Current job status
+  * In progress (heartbeat)
+  * Failed to execute, with cause
+  * Finished with return code
+* Output files produced by the target
+* `stdout` and `stdin`
