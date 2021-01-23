@@ -17,3 +17,20 @@
   * Finished with return code
 * Output files produced by the target
 * `stdout` and `stdin`
+
+# Implementation
+
+## SSH
+
+[ssh2](https://www.npmjs.com/package/ssh2) is a high-quality Node.js implementation of SSH. Both the client and the daemon would use this library, not OpenSSH. We are using SSH somewhat creatively as a platform on which to build our protocol, so quell any connotations regarding command execution as literal `exec()` on the server, or SFTP as direct filesystem access.
+
+* Detect unavailability: SSH has built-in heartbeat.
+* Transfer input files: open SFTP channel within SSH connection.
+* Transfer output files: **unknown, more research needed**
+* Trigger a job: command execution is essentially a remote procedure call (RPC).
+  * Send job information as JSON over `stdin`.
+  * Receive `stdout` and `stderr` directly from target execution.
+* Authentication of both daemon and client.
+  * Opt-in: we can ignore this feature initially, but it's there when we need it.
+* Encryption and compression for free!
+* Extensible: We can open full-duplex streams for arbitrary data, if SFTP and command execution is not enough. This is essentially using SSH as SSL.
