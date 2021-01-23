@@ -33,4 +33,8 @@
 * Authentication of both daemon and client.
   * Opt-in: we can ignore this feature initially, but it's there when we need it.
 * Encryption and compression for free!
-* Extensible: We can open full-duplex streams for arbitrary data, if SFTP and command execution is not enough. This is essentially using SSH as SSL.
+
+A few other advantages, which haven't been fully explored:
+
+* Easy debugging: we can use command-line `ssh` with some scripting as a mock client.
+* Extensible: we can open full-duplex streams for arbitrary data, if SFTP and command execution is not enough. This is essentially using SSH as SSL.
