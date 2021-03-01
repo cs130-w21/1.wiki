@@ -22,6 +22,7 @@ After a job has been started, as sub-tasks are completed, the controller will ou
 ## Cancel Job
 To cancel an ongoing job, sending a **SIGINT** to the process will suffice. The controller will notify the client to stop all communication with daemons and gracefully exit.
 <br/>
+<br/>
 [Insert Screenshot here]
 
 # Setting Up Daemon
