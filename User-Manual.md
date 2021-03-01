@@ -1,9 +1,9 @@
 # Setting Up Controller
 
 ## Initiating Job
-The general usage follows the following syntax:
+The general usage follows the following syntax:<br/>
 `junknet [DOCKER_IMAGE] [LIST_OF_TARGETS]`
-A specific makefile can be specified with `-f [MAKEFILE]`. If not, make will look for makefiles **GNUmakefile**, **Makefile**, and **Makefile**, in that order.
+A specific makefile can be specified with `-f [MAKEFILE]`. If not, make will look for makefiles **GNUmakefile**, **Makefile**, and **Makefile**, in that order.<br/>
 [Insert ScreenShot here]
 
 ## Monitor Progress
