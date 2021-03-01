@@ -9,7 +9,9 @@ The general usage follows the syntax:
 <br/>
 A specific makefile can be specified with `-f [MAKEFILE]`. If not, make will look for makefiles _GNUmakefile_, _Makefile_, and _Makefile_, in that order.
 <br/>
+<br/>
 [Insert ScreenShot here]
+<br/>
 <br/>
 At this point the client will look for daemons to give sub-tasks to, send the files needed for the subtask and wait for the sub-targets to get sent back.
 ## Monitor Progress
