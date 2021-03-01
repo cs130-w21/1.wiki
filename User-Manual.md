@@ -1,6 +1,10 @@
 # Setting Up Controller
 
 ## Initiating Job
+The general usage follows the following syntax:
+`junknet [DOCKER_IMAGE] [LIST_OF_TARGETS]`
+A specific makefile can be specified with `-f [MAKEFILE]`
+[Insert ScreenShot here]
 
 ## Monitor Progress
 After a job has been started, as sub-tasks are completed, the controller will output a single line stating that it is done.
