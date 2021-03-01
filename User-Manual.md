@@ -3,7 +3,7 @@
 ## Initiating Job
 The general usage follows the following syntax:
 `junknet [DOCKER_IMAGE] [LIST_OF_TARGETS]`
-A specific makefile can be specified with `-f [MAKEFILE]`
+A specific makefile can be specified with `-f [MAKEFILE]`. If not, make will look for makefiles **GNUmakefile**, **Makefile**, and **Makefile**, in that order.
 [Insert ScreenShot here]
 
 ## Monitor Progress
