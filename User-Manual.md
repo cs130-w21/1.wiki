@@ -1,5 +1,13 @@
 # Setting Up Controller
+## External Dependencies
 
+Since we are running our daemon in a docker container, devices on which the daemon would run on will need:
+
+- [Docker Engine](https://docs.docker.com/engine/), latest stable version.
+
+### Windows
+
+The easiest way to install the Docker daemon is via [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-windows).
 ## Initiating Job
 The general usage follows the syntax:
 <br/>
