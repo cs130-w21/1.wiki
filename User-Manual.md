@@ -8,6 +8,7 @@ Since we are running our daemon in a docker container, devices on which the daem
 ### Windows
 
 The easiest way to install the Docker daemon is via [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-windows).
+#Using Controller/Client
 ## Initiating Job
 The general usage follows the syntax:
 <br/>
@@ -34,7 +35,7 @@ To cancel an ongoing job, sending a **SIGINT** to the process will suffice. The 
 [Insert Screenshot here]
 
 # Setting Up Daemon
-
+#Using Daemon
 ## Start Daemon
 
 ## Stop Daemon
