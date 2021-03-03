@@ -12,14 +12,15 @@ The easiest way to install the Docker daemon is via [Docker Desktop](https://hub
 ## Initiating Job
 ### SYNOPSIS
 
-`junknet-make [DOCKER_IMAGE] [LIST_OF_TARGETS]` 
+`junknet-make [DOCKER_IMAGE] [LIST_OF_TARGETS]...`
 
-A specific makefile can be specified with `-f [MAKEFILE]`. If not, make will look for makefiles _GNUmakefile_, _Makefile_, and _Makefile_, in that order.
-<br/>
-<br/>
+### OPTIONS
+
+-f : Specify a makefile. If not given, make will look for makefiles _GNUmakefile_, _Makefile_, and _Makefile_, in that order.
+
 [Insert ScreenShot here]
-<br/>
-<br/>
+
+
 At this point the client will look for daemons to give sub-tasks to, send the files needed for the subtask and wait for the sub-targets to get sent back.
 ## Monitor Progress
 After a job has been started, as sub-tasks are completed, the controller will output a single line stating that it is done.
