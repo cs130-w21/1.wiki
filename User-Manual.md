@@ -8,7 +8,7 @@ Since we are running our daemon in a docker container, devices on which the daem
 ### Windows
 
 The easiest way to install the Docker daemon is via [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-windows).
-# Using Controller/Client
+# Using Controller
 ## Initiating Job
 The general usage follows the syntax:
 <br/>
