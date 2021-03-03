@@ -39,6 +39,8 @@ To cancel an ongoing job, sending a **SIGINT** to the process will suffice. The 
 ## Start Daemon
 To start the daemon enter : `junknetd -h [HOST-KEY] -p [PORTNUM]`
 
+Both options are required to start the daemon.
+
 ### OPTIONS
 
 -h, --hostKeys: Specify private SSH key file(s) to identify this server.
