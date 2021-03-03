@@ -10,12 +10,10 @@ Since we are running our daemon in a docker container, devices on which the daem
 The easiest way to install the Docker daemon is via [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-windows).
 # Using Controller
 ## Initiating Job
-the syntax for initiating a job:
-<br/>
-<br/>
+### SYNOPSIS
+
 `junknet-make [DOCKER_IMAGE] [LIST_OF_TARGETS]` 
-<br/>
-<br/>
+
 A specific makefile can be specified with `-f [MAKEFILE]`. If not, make will look for makefiles _GNUmakefile_, _Makefile_, and _Makefile_, in that order.
 <br/>
 <br/>
