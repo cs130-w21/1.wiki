@@ -10,7 +10,7 @@ Since we are running our daemon in a docker container, devices on which the daem
 The easiest way to install the Docker daemon is via [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-windows).
 # Using Controller
 ## Initiating Job
-The general usage follows the syntax:
+the syntax for initiating a job:
 <br/>
 <br/>
 `junknet-make [DOCKER_IMAGE] [LIST_OF_TARGETS]` 
@@ -37,5 +37,13 @@ To cancel an ongoing job, sending a **SIGINT** to the process will suffice. The 
 # Setting Up Daemon
 # Using Daemon
 ## Start Daemon
+To start the daemon enter : `junknetd -h [HOST-KEY] -p [PORTNUM]`
+
+### OPTIONS
+
+-h, --hostKeys: Specify private SSH key file(s) to identify this server.
+
+-p, --port: Specifies port number to listen to. Will listen to any open port when given 0.
+
 
 ## Stop Daemon
