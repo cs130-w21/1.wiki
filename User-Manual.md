@@ -50,6 +50,7 @@ Both options are required to start the daemon.
 
 -p, --port: Specifies port number to listen to. Will listen to any open port when given 0.
 
+[Insert Screenshot here]
 
 ## Stop Daemon
 To cancel an ongoing job, similar to the controller, sending a **SIGINT** to the process will suffice. 
