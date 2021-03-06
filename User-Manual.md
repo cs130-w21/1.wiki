@@ -26,7 +26,7 @@ Distributes the work of creating the list of targets based on the Makefile to av
 
 -f : Specify a Makefile. If not given, make will look for makefiles _GNUmakefile_, _Makefile_, and _Makefile_, in that order.
 
-[[images/junknet-make-initiate]]
+[[images/junknet-make-initiate.png]]
 
 ## Monitor Progress
 After a job has been started, as sub-tasks are completed, the controller will output a single line stating that it is done.
@@ -36,7 +36,7 @@ After a job has been started, as sub-tasks are completed, the controller will ou
 ## Cancel Job
 To cancel an ongoing job, sending a **SIGINT** to the process will suffice. The controller will notify the client to stop all communication with daemons and gracefully exit.
 
-![junknet-make-cancel](images/junknet-make-cancel)
+![junknet-make-cancel](images/junknet-make-cancel.png)
 
 # Using Daemon
 ## Start Daemon
