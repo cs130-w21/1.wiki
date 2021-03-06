@@ -16,7 +16,7 @@ The easiest way to install the Docker daemon is via [Docker Desktop](https://hub
 ## Initiating Job
 ### SYNTAX
 
-`junknet-make [DOCKER_IMAGE] [LIST_OF_TARGETS]...`
+`npx junknet-make [DOCKER_IMAGE] [LIST_OF_TARGETS]...`
 
 ### DESCRIPTION
 
@@ -26,7 +26,7 @@ Distributes the work of creating the list of targets based on the Makefile to av
 
 -f : Specify a Makefile. If not given, make will look for makefiles _GNUmakefile_, _Makefile_, and _Makefile_, in that order.
 
-[Insert ScreenShot here]
+![junknet-make-initiate](images/junknet-make-initiate)
 
 ## Monitor Progress
 After a job has been started, as sub-tasks are completed, the controller will output a single line stating that it is done.
@@ -35,12 +35,12 @@ After a job has been started, as sub-tasks are completed, the controller will ou
 
 ## Cancel Job
 To cancel an ongoing job, sending a **SIGINT** to the process will suffice. The controller will notify the client to stop all communication with daemons and gracefully exit.
-<br/>
-<br/>
-[Insert Screenshot here]
+
+![junknet-make-cancel](images/junknet-make-cancel)
+
 # Using Daemon
 ## Start Daemon
-To start the daemon enter : `junknetd -h [HOST-KEY] -p [PORTNUM]`
+To start the daemon enter : `npx junknetd -h [HOST-KEY] -p [PORTNUM]`
 
 Both options are required to start the daemon.
 
@@ -52,3 +52,4 @@ Both options are required to start the daemon.
 
 
 ## Stop Daemon
+To cancel an ongoing job, similar to the controller, sending a **SIGINT** to the process will suffice. 
