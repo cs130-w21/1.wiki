@@ -1,10 +1,9 @@
-# Setting Up Controller
-## External Dependencies
+# Setting Up
+Clone our repository at https://github.com/cs130-w21/1.git.
 
-Since we are running our daemon in a docker container, devices on which the daemon would run on will need:
+Run `npm install junknet` to get the required dependencies.
 
-- [Docker Engine](https://docs.docker.com/engine/), latest stable version.
-
+ 
 ### Windows
 
 The easiest way to install the Docker daemon is via [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-windows).
@@ -36,6 +35,12 @@ To cancel an ongoing job, sending a **SIGINT** to the process will suffice. The 
 [Insert Screenshot here]
 
 # Setting Up Daemon
+
+## External Dependencies
+
+Since we are running our daemon in a docker container, devices on which the daemon would run on will need:
+
+- [Docker Engine](https://docs.docker.com/engine/), latest stable version.
 # Using Daemon
 ## Start Daemon
 To start the daemon enter : `junknetd -h [HOST-KEY] -p [PORTNUM]`
