@@ -54,3 +54,8 @@ Both options are required to start the daemon.
 
 ## Stop Daemon
 To cancel an ongoing job, similar to the controller, sending a **SIGINT** to the process will suffice. 
+
+# Caveats
+
+* We prohibit the use of file names with spaces
+* We prohibit the use of grouped targets
