@@ -8,6 +8,8 @@ You can do this by running `git clone https://github.com/cs130-w21/1.git` from y
 Then, navigate to the project directory (`cd 1`), and run `npm install junknet`. 
 This will install junknet and its dependencies to a local directory; you should be able to run junknet from that directory. If you'd like to install junknet globally, run `npm install -g junknet` instead. 
 
+You will also need to install a recent (>`4.3`) version of [GNU Make](https://www.gnu.org/software/make/).
+
 ## Daemon Dependencies
 
 The above two steps are sufficient if you want to use Junknet as a Client. 
