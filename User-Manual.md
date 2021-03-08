@@ -59,7 +59,7 @@ Note that not all Docker images include a copy of `make`. Junknet needs a docker
 
 After a job has been started, as sub-tasks are completed, the controller will output a single line stating that it is done.
 
-[Insert Screenshot here]
+![job-progress](images/job-progress.PNG)
 
 ## Cancelling Jobs
 
@@ -83,7 +83,8 @@ Both options are required to start the daemon.
 
 -p, --port: Specifies the local port number the daemon will listen on. When given `0`, the daemon will listen on any open port.
 
-[Insert Screenshot here]
+![host-key-generation](images/ssh_key_gen.PNG)
+![host-key-usage](images/host_key_usage.PNG)
 
 ## Stop Daemon
 
