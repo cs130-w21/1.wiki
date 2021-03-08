@@ -57,7 +57,7 @@ Note that not all Docker images include a copy of `make`. Junknet needs a docker
 
 ## Monitoring Job Progress
 
-After a job has been started, as sub-tasks are completed, the controller will output a single line stating that it is done.
+After a job has been started, as sub-tasks are completed, the controller will output a status update on the completed sub-task.
 
 ![job-progress](images/job-progress.PNG)
 
