@@ -95,6 +95,10 @@ To cancel an ongoing job, send a **SIGINT** to the process, just as with the Cli
 * We support Makefiles as defined by [POSIX](https://pubs.opengroup.org/onlinepubs/009695399/utilities/make.html#tag_04_84_13_03). We do not support GNU extensions to the Makefile format, such as grouped targets (`&:`) and phony targets (`.PHONY`). 
 * `junknet-make` will use the file called `Makefile` in your current working directory. It will be possible to specify alternate Makefile locations in a future release.  
 
+# Known Bugs
+
+When all files are up to date, Junknet throws an error instead of printing a helpful message specific message (eg. "make: all targets up to date. Nothing to do"). This does not lead to any problems with program behavior; it's just a reporting thing. 
+
 # Developers
 
 Check out our developer resources at https://junknet.netlify.app/. 
