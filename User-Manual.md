@@ -75,11 +75,9 @@ The Client will stop all communications with Daemons, and will gracefully exit.
 
 To start the daemon, enter: `npx junknetd -h [HOST-KEY] -p [PORTNUM]`
 
-Both options are required to start the daemon.
-
 ### OPTIONS
 
--h, --hostKeys: Specify private SSH key file(s) to identify this server. You can generate a ssh key  with the `ssh-keygen` program. 
+-h, --hostKeys: Specify private SSH key file(s) to identify this server. You can generate a ssh key  with the `ssh-keygen` program. If this option is not given host.key is automatically used as the host key.
 
 -p, --port: Specifies the local port number the daemon will listen on. When given `0`, the daemon will listen on any open port.
 
