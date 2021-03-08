@@ -2,9 +2,11 @@
 
 ## Installing Junknet 
 
-To use Junknet, clone our git repository from `https://github.com/cs130-w21/1.git`.
-You can do this by running `git clone https://github.com/cs130-w21/1.git` from your shell. 
+We have put Junknet on [npm](https://www.npmjs.com/package/junknet). 
+To install it, you can run `npm install junknet`. 
 
+Alternatively, you can build it from source. First, clone our git repository from `https://github.com/cs130-w21/1.git`.
+You can do this by running `git clone https://github.com/cs130-w21/1.git` from your shell. 
 Then, navigate to the project directory (`cd 1`), and run `npm install junknet`. 
 This will install junknet and its dependencies to a local directory; you should be able to run junknet from that directory. If you'd like to install junknet globally, run `npm install -g junknet` instead. 
 
